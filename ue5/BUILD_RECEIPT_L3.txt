@@ -1,0 +1,7 @@
+﻿L3
+module=VibeShift
+dll=D:\DPS Phaser PRojects\The Vibe Shift - Latent Space Feb 2026\ue5\Binaries\Win64\UnrealEditor-VibeShift.dll
+built=2026-09-16 19:22:08Z
+engine=C:\Program Files\Epic Games\UE_5.8
+config=Development
+platform=Win64

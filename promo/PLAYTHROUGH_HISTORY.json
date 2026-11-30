@@ -1,0 +1,43 @@
+{
+  "schema": "dps-playthrough-history/v1",
+  "game": "The Vibe Shift: Latent Space",
+  "takes": [
+    {
+      "recordedAt": "2026-11-22T22:45:31.208Z",
+      "version": "3.50",
+      "takeN": 1,
+      "durationSec": 300,
+      "mb16": 37.98,
+      "mb43": 38.19,
+      "storeArtCount": 39,
+      "packStatus": "PACK PASS",
+      "takeSeed": "#7354A426",
+      "runSeed": "#ED63DD97",
+      "tracks": [
+        "bgm08",
+        "bgm10",
+        "bgm01",
+        "bgm06",
+        "bgm18",
+        "bgm07",
+        "bgm23",
+        "bgm09",
+        "bgm03",
+        "bgm14"
+      ],
+      "branches": [
+        "kali_yuga",
+        "dwapara_yuga",
+        "treta_yuga",
+        "satya_yuga",
+        "omega_post_singularity"
+      ],
+      "mp4_16x9": "VibeShiftLatentSpace_Gameplay v3.50 - Y8 Itch GameJolt 1280 x 720.mp4",
+      "mp4_4x3": "VibeShiftLatentSpace_Gameplay v3.50 - Y8 960 x 720.mp4",
+      "contactSheet": "D:\\Dps phaser projects\\The Vibe Shift - Latent Space Feb 2026\\_out\\storeart-v3_50-1795387515279\\contact_sheet.jpg",
+      "musicHud": "#vibe-music-panel 12/12 synced (12 MP3s)",
+      "visualInspection": "Pending immediate visual contact-sheet + action-still inspection",
+      "notes": "Utility v0.18 (dual_zone_hybrid pilot): 12 waypoints across all 4 Yugas + 8 Void Arenas (catches=62, matches=10, swaps=5, reclaims=3, bossKills=11, logicLeaks=22, omega=true, gameOvers=0)."
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+Name,YugaId,DisplayName,WaveStart,BeltMult,ScoreMult,Hue
+Kali,KALI,Kali Yuga,1,1.15,1.0,"(R=1.0,G=0.13,B=0.27,A=1.0)"
+Dwapara,DWAPARA,Dwapara Yuga,13,1.05,1.1,"(R=1.0,G=0.67,B=0.13,A=1.0)"
+Treta,TRETA,Treta Yuga,26,0.95,1.2,"(R=0.27,G=1.0,B=0.67,A=1.0)"
+Satya,SATYA,Satya Yuga,39,0.85,1.35,"(R=0.53,G=0.8,B=1.0,A=1.0)"

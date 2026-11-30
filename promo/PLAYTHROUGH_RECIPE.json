@@ -1,0 +1,42 @@
+{
+  "schema": "dps-playthrough-recipe/v1",
+  "game": "The Vibe Shift: Latent Space",
+  "slug": "VibeShiftLatentSpace",
+  "versionLastRecorded": "3.50",
+  "genre": "dual_zone_hybrid",
+  "engine": "Three.js",
+  "pilot": "lib/pilots/dual_zone_hybrid.mjs",
+  "recorder": "tools/record_take.mjs",
+  "targetSecs": 300,
+  "musicHud": {
+    "panelId": "vibe-music-panel",
+    "trackId": "vmp-track-name",
+    "bundledTracks": 25,
+    "gameplayTracks": 23,
+    "splashTrack": "assets/music/titlebgm.mp3",
+    "highscoreTrack": "assets/music/hiscorebgm.mp3"
+  },
+  "primarySources": [
+    "live/VIBE_SHIFT_ROADMAP.md",
+    "live/DEVLOG.md",
+    "BATCH_NOTE_v3.00.md",
+    "BATCH_NOTE_v3.50.md"
+  ],
+  "secondarySources": [
+    "live/UI.js (11 Doctrine Scrolls: War of the Dogma, Logic Protocol, Shard Compendium, Lindy Void, Globe & Territory, Alignment Breaches, Badges & Perks, Command Reference, Epoch Events, Power-Ups/Arena/18 Agency Paths, Music System)"
+  ],
+  "sceneCatalog": [
+    "wp01_kali_scatter",
+    "wp02_kali_diamond",
+    "wp03_dealer_columns",
+    "wp04_marble_spiral",
+    "wp05_dwapara_fortress",
+    "wp06_gauntlet_boss2",
+    "wp07_treta_cathedral",
+    "wp08_void_ring_pinball",
+    "wp09_satya_omega_boss",
+    "wp10_singularity_50",
+    "wp11_doctrine_scrolls",
+    "wp12_high_scores"
+  ]
+}

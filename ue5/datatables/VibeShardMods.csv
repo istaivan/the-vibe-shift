@@ -1,0 +1,7 @@
+Name,ModId,Weight,Tint,Description
+Golden,GOLDEN,0.04,"(R=1,G=1,B=0,A=1)",Score mult
+Doctrine,DOCTRINE,0.02,"(R=1,G=0,B=1,A=1)",Wildcard
+Entangled,ENTANGLED,0.02,"(R=0.67,G=0.4,B=1,A=1)",Pair bonus
+Echo,ECHO,0.02,"(R=0.4,G=1,B=0.8,A=1)",Ghost twin
+Karma,KARMA,0.015,"(R=1,G=0.87,B=0.4,A=1)",Miss refund
+Glitch,GLITCH,0.02,"(R=1,G=0,B=0.67,A=1)",Type flicker

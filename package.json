@@ -1,0 +1,36 @@
+{
+  "name": "the-vibe-shift",
+  "version": "3.50.0",
+  "description": "The Vibe Shift: Latent Space — belt, yugas, doctrine.",
+  "author": "Douglas P. Stoothoff",
+  "license": "UNLICENSED",
+  "private": true,
+  "main": "desktop/main.js",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder --win portable",
+    "dist:steam": "electron-builder --win dir",
+    "zip": "python tools/package_vibeshift_zips.py",
+    "soundtrack": "python tools/build_soundtrack.py",
+    "capsules": "python tools/steam_capsules.py",
+    "ship": "powershell -ExecutionPolicy Bypass -File tools/ship_vibeshift.ps1"
+  },
+  "build": {
+    "appId": "com.stoothoff.thevibeshift",
+    "productName": "The Vibe Shift",
+    "copyright": "Copyright © 2026 Douglas P. Stoothoff",
+    "files": ["desktop/**", "live/**"],
+    "directories": { "output": "dist-desktop" },
+    "win": {
+      "target": ["portable", "dir"],
+      "icon": "desktop/icon.png",
+      "requestedExecutionLevel": "asInvoker"
+    },
+    "portable": { "artifactName": "TheVibeShift-v${version}-win64.exe" },
+    "asarUnpack": ["**/*.mp3", "**/*.ogg", "**/*.wav", "**/*.wasm"]
+  },
+  "devDependencies": {
+    "electron": "^43.2.0",
+    "electron-builder": "^26.15.3"
+  }
+}

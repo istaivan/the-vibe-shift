@@ -1,0 +1,69 @@
+{
+  "game": "The Vibe Shift: Latent Space",
+  "version": "3.50",
+  "takeN": 1,
+  "phaseMarks": {
+    "Kali_Yuga_Wave_1_SCATTER": 0,
+    "Kali_Yuga_Wave_2_DIAMOND": 28,
+    "Alignment_Breach_Wave_3_COLUMNS": 54,
+    "Lindy_Void_Wave_6_SPIRAL": 80,
+    "Dwapara_Yuga_Wave_14_FORTRESS": 106,
+    "Dwapara_Siege_Wave_18_GAUNTLET": 132,
+    "Treta_Yuga_Wave_27_CATHEDRAL": 158,
+    "Treta_Pinball_Wave_32_VOID_RING": 184,
+    "Satya_Yuga_Wave_40_SPIRAL": 210,
+    "Wave_50_Climax_VOID_RING": 238,
+    "Title_Doctrine_Scrolls_War_Command_Reference_Agency_Paths": 266,
+    "High_Scores_Hall": 284
+  },
+  "chapters": [
+    {
+      "startSec": 0,
+      "label": "Kali Yuga (Wave 1, SCATTER) — Opening Klax + Arkanoid + Globe"
+    },
+    {
+      "startSec": 28,
+      "label": "Kali Yuga (Wave 2, DIAMOND) — Golden Shards, Streak & Swaps"
+    },
+    {
+      "startSec": 54,
+      "label": "Alignment Breach (Wave 3, COLUMNS) — The Dealer Boss + Logic Leak"
+    },
+    {
+      "startSec": 80,
+      "label": "Lindy Void (Wave 6, SPIRAL) — 3-Bounce Reclamation & Poker"
+    },
+    {
+      "startSec": 106,
+      "label": "Dwapara Yuga (Wave 14, FORTRESS) — Latent Bloom & Volatile"
+    },
+    {
+      "startSec": 132,
+      "label": "Dwapara Siege (Wave 18, GAUNTLET) — Multi-Ball & Dealer Volley"
+    },
+    {
+      "startSec": 158,
+      "label": "Treta Yuga (Wave 27, CATHEDRAL) — Doctrine Time-Slow & Quote"
+    },
+    {
+      "startSec": 184,
+      "label": "Treta Pinball (Wave 32, VOID_RING) — Bumpers & Hero Blitz"
+    },
+    {
+      "startSec": 210,
+      "label": "Satya Yuga (Wave 40, SPIRAL) — Omega Claw, Logic Leak & Dealer"
+    },
+    {
+      "startSec": 238,
+      "label": "Wave 50 Climax (VOID_RING) — 100% Omega Post Singularity!"
+    },
+    {
+      "startSec": 266,
+      "label": "Title & Doctrine Scrolls (War, Command Reference, Agency Paths)"
+    },
+    {
+      "startSec": 284,
+      "label": "High Scores Hall — The Clout Record Finale"
+    }
+  ]
+}

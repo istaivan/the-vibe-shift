@@ -1,0 +1,54 @@
+{
+ "game": "the-vibe-shift",
+ "at": "2026-09-19 18:47",
+ "model": "claude-sonnet-5",
+ "cap_usd": 5.0,
+ "slices": [
+  {
+   "id": "decide:StrategyMap.triggerHeroBehavior",
+   "kind": "decide",
+   "file": "live/StrategyMap.js",
+   "fn": "triggerHeroBehavior",
+   "line": 248,
+   "excerpt": "\n    triggerHeroBehavior(faction) {\n        const factionHeroes = this.heroes.filter(h => h.faction === faction);\n        if (!factionHeroes.length) return;\n        const hero = factionHeroes[Math.floor(Math.random() * factionHeroes.length)];\n        const roll = Math.random();\n\n        if (roll < 0.50) {\n            // Standard: advance on enemy node\n            const targets = this.nodes.filter(n => n.faction !== faction);\n            if (targets.length > 0) {\n                const target = targets[Math.floor(Math.random() * targets.length)];\n                hero.targetNodeIndex = target.id;\n                hero.moveProgress = 0;\n            }\n        } else if (roll < 0.70) {\n            // Reinforce: move to own nearest threatened node\n            const own = this.nodes.filter(n => n.faction === faction);\n            if (own.length > 0) {\n                const target = own[Math.floor(Math.random() * own.length)];\n                hero.targetNodeIndex = target.id;\n                hero.moveProgress = 0;\n            }\n        } else if (roll < 0.85) {\n            // Blitz: fast hero moves at 2\u00d7 speed this trip\n            const targets = this.nodes.filter(n => n.faction !== faction);\n            if (targets.length > 0) {\n                const target = targets[Math.floor(Math.random() * targets.length)];\n                hero.targetNodeIndex = target.id;\n                hero.move\n  \u2026",
+   "why": "the code decides for a non-player and a policy could weigh more than it does",
+   "ask": "Given this state, which of the listed options should this actor take, and why in one sentence?",
+   "shape": "{\"choice\": \"<one of the option ids>\", \"confidence\": 0.0, \"reason\": \"<one sentence>\"}",
+   "prompt_tokens": 803,
+   "max_tokens": 400,
+   "worst_usd": 0.014015,
+   "score": 10.0,
+   "notes": [
+    "7 branches",
+    "0 listed options",
+    "5 rolls"
+   ]
+  },
+  {
+   "id": "decide:LatentDoctrine.pickModifier",
+   "kind": "decide",
+   "file": "live/LatentDoctrine.js",
+   "fn": "pickModifier",
+   "line": 94,
+   "excerpt": "\nexport function pickModifier(gameFlags = {}",
+   "why": "the code decides for a non-player and a policy could weigh more than it does",
+   "ask": "Given this state, which of the listed options should this actor take, and why in one sentence?",
+   "shape": "{\"choice\": \"<one of the option ids>\", \"confidence\": 0.0, \"reason\": \"<one sentence>\"}",
+   "prompt_tokens": 350,
+   "max_tokens": 400,
+   "worst_usd": 0.01175,
+   "score": 2.5,
+   "notes": [
+    "0 branches",
+    "0 listed options",
+    "0 rolls"
+   ]
+  }
+ ],
+ "roadmap_hits": [],
+ "learnings": [
+  "2 candidate places across 23 files: decide 2",
+  "1 decisions are ROLLED (rng inside) \u2014 the cheapest, safest slices: Jev replaces a coin, the coin stays as the fallback. First candidates: decide:StrategyMap.triggerHeroBehavior",
+  "worst case per question at claude-sonnet-5: $0.0118\u2013$0.0140; a $5 sweep buys 356+ questions of the dearest shape"
+ ]
+}

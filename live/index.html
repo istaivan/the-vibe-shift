@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>THE VIBE SHIFT: LATENT SPACE v3.50</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Press+Start+2P&display=swap" rel="stylesheet">
+    <script>
+      // Must be in <head> before any module loads.
+      // Suppresses screen.orientation.lock() NotSupportedError thrown by
+      // platform scripts (Rosebud OGP.js etc.) on desktop/non-mobile devices.
+      (function() {
+        function suppressOrientationRejection(e) {
+          var r = e.reason;
+          if (!r) return;
+          // Match by name+message OR by the stack containing orientation.lock
+          var isOrientationError =
+            (r.name === 'NotSupportedError') ||
+            (r.name === 'SecurityError') ||
+            (typeof r.message === 'string' && (
+              r.message.toLowerCase().indexOf('orientation') !== -1 ||
+              r.message.toLowerCase().indexOf('screen.orientation') !== -1
+            )) ||
+            (typeof r.stack === 'string' && r.stack.indexOf('orientation') !== -1);
+          if (isOrientationError) {
+            e.preventDefault();
+            e.stopImmediatePropagation();
+          }
+        }
+        window.addEventListener('unhandledrejection', suppressOrientationRejection, true);
+        // Also patch screen.orientation.lock directly so it never rejects
+        if (typeof screen !== 'undefined' && screen.orientation && screen.orientation.lock) {
+          var _origLock = screen.orientation.lock.bind(screen.orientation);
+          screen.orientation.lock = function(orientation) {
+            return _origLock(orientation).catch(function() { /* suppress */ });
+          };
+        }
+      })();
+    </script>
+    <script type="importmap">
+      {
+        "imports": {
+          "three": "./vendor/three.module.min.js",
+          "tone": "./vendor/tone.js"
+        }
+      }
+    </script>
+    <style>
+      html, body { margin: 0; padding: 0; background-color: #050505; overflow: hidden; }
+      #ui { font-family: 'Orbitron', sans-serif; pointer-events: none; }
+    </style>
+  </head>
+  <body>
+    <script src="vendor/Tone.umd.js"></script>
+    <script src="persist.js"></script>
+    <script src="steamach.js"></script>
+    <script src="vibe-kernel.js"></script>
+    <script type="module" src="main.js"></script>
+    <!-- Rosebud editor-only scripts disabled for the standalone wrap:
+    <script src="https://storage.googleapis.com/rosebud_staticfiles/ChatManager.js"></script>
+    <script src="https://storage.googleapis.com/rosebud_staticfiles/ImageGenerator.js"></script>
+    <script src="https://storage.googleapis.com/rosebud_staticfiles/ProgressLogger.js"></script>
+    <script src="https://storage.googleapis.com/rosebud_staticfiles/OGP.js"></script>
+    -->
+  </body>
+</html>
